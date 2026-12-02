@@ -1,0 +1,10 @@
+cmake-build-*/
+/.idea
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+
+!libfreeglut_static.a
